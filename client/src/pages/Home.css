@@ -1,0 +1,399 @@
+
+
+/* Main Home Page */
+.home-page {
+  color: #0F172A;
+  overflow: hidden;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 80px 8%;
+  min-height: 500px;
+  background: linear-gradient(120deg, #EFF6FF, #F8FBFF);
+  position: relative;
+}
+
+.hero-content {
+  max-width: 600px;
+  width: 57%;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: #DBEAFE;
+  color: #2563EB;
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 22px;
+  color: #0F172A;
+}
+
+.hero-content h1 span {
+  color: #2563EB;
+}
+
+.hero-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #64748B;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+/* Hero Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background: #2563EB;
+  color: white;
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.2);
+}
+
+.primary-btn:hover {
+  background: #1D4ED8;
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  background: white;
+  color: #2563EB;
+  border: 1px solid #BFDBFE;
+}
+
+.secondary-btn:hover {
+  background: #DBEAFE;
+  transform: translateY(-3px);
+}
+
+/* Doctor Image */
+.hero-image-area {
+  width: 43%;
+  min-height: 340px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-image-area img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 15px 20px rgba(15, 23, 42, 0.12));
+}
+
+/* Hero Decorations */
+.hero-decoration {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(96, 165, 250, 0.12);
+  z-index: 0;
+}
+
+.hero-decoration-one {
+  width: 250px;
+  height: 250px;
+  right: 5%;
+  top: 5%;
+}
+
+.hero-decoration-two {
+  width: 130px;
+  height: 130px;
+  right: 40%;
+  bottom: 5%;
+}
+
+/* Common Sections */
+.home-section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.section-line {
+  width: 45px;
+  height: 3px;
+  background: #2563EB;
+  border-radius: 10px;
+}
+
+.section-description {
+  color: #64748B;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+/* Feature Cards */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.home-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  text-align: left;
+  padding: 28px;
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+  transition: 0.3s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.09);
+  border-color: #BFDBFE;
+}
+
+.home-card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+  color: #0F172A;
+}
+
+.home-card p {
+  color: #64748B;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+/* Feature Icons */
+.feature-icon {
+  min-width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.blue-icon {
+  color: #2563EB;
+  background: #DBEAFE;
+}
+
+.green-icon {
+  color: #059669;
+  background: #D1FAE5;
+}
+
+.purple-icon {
+  color: #7C3AED;
+  background: #EDE9FE;
+}
+
+/* Specialization Section */
+.specialization-section {
+  background: #F8FAFC;
+}
+
+.specialization-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  padding: 30px 20px;
+  background: white;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.specialization-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+  border-color: #BFDBFE;
+}
+
+.specialization-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 28px;
+}
+
+.specialization-card h3 {
+  font-size: 18px;
+  color: #0F172A;
+}
+
+.heart-icon {
+  color: #DC2626;
+  background: #FEE2E2;
+}
+
+.skin-icon {
+  color: #2563EB;
+  background: #DBEAFE;
+}
+
+.dental-icon {
+  color: #059669;
+  background: #D1FAE5;
+}
+
+.specialization-arrow {
+  position: absolute;
+  right: 20px;
+  top: 25px;
+  color: #94A3B8;
+  font-size: 25px;
+}
+
+/* Footer */
+.home-footer {
+  padding: 40px 8%;
+  text-align: center;
+  background: #0F172A;
+  color: white;
+}
+
+.home-footer h3 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.home-footer p {
+  color: #CBD5E1;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.home-footer .copyright {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #94A3B8;
+}
+
+/* Tablet Responsive */
+@media (max-width: 900px) {
+  .hero {
+    padding: 60px 6%;
+    gap: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image-area {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .hero-image-area img {
+    max-width: 350px;
+  }
+
+  .home-section {
+    padding: 55px 6%;
+  }
+
+  .section-title {
+    font-size: 23px;
+  }
+
+  .section-line {
+    width: 25px;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .home-card {
+    padding: 22px;
+  }
+}

@@ -1,0 +1,95 @@
+
+.my-appointments-page {
+  min-height: 80vh;
+  padding: 40px 6%;
+  background: #F8FAFC;
+}
+
+.my-appointments-page h1 {
+  color: #0F172A;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.my-appointments-page > p {
+  color: #64748B;
+  margin-bottom: 28px;
+}
+
+.appointments-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.appointment-card {
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.appointment-card h3 {
+  color: #1D4ED8;
+  margin-bottom: 16px;
+}
+
+.appointment-card p {
+  color: #334155;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+.appointment-card strong {
+  color: #2563EB;
+  text-transform: capitalize;
+}
+
+.no-appointments {
+  padding: 25px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  color: #64748B;
+  text-align: center;
+}
+
+.my-appointments-page .booking-error {
+  color: #DC2626;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+  .my-appointments-page {
+    padding: 30px 18px;
+  }
+
+  .my-appointments-page h1 {
+    font-size: 25px;
+  }
+}
+
+.cancel-appointment-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px 15px;
+  background: #DC2626;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cancel-appointment-btn:hover {
+  background: #B91C1C;
+}
+
+.booking-success {
+  color: #16A34A;
+  font-weight: 600;
+  margin-bottom: 16px;
+}

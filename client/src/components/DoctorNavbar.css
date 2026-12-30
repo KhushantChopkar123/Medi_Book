@@ -1,0 +1,59 @@
+
+.doctor-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5%;
+  background: #0F172A;
+  color: #FFFFFF;
+}
+
+.doctor-logo {
+  color: #FFFFFF;
+  font-size: 21px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.doctor-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.doctor-nav-links a {
+  color: #E2E8F0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.doctor-nav-links a:hover {
+  color: #38BDF8;
+}
+
+.doctor-nav-links button {
+  background: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  padding: 9px 17px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.doctor-nav-links button:hover {
+  background: #1D4ED8;
+}
+
+@media (max-width: 600px) {
+  .doctor-navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .doctor-nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

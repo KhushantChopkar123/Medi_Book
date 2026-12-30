@@ -1,0 +1,75 @@
+
+.add-doctor-page {
+  min-height: 100vh;
+  background: #F8FAFC;
+  padding: 40px 20px;
+}
+
+.add-doctor-page h1 {
+  color: #0F172A;
+  margin-bottom: 8px;
+}
+
+.add-doctor-page > p {
+  color: #334155;
+  margin-bottom: 25px;
+}
+
+.add-doctor-form {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+}
+
+.add-doctor-form > label {
+  display: block;
+  margin: 15px 0 7px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.add-doctor-form > input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.days-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 12px 0 20px;
+}
+
+.day-option {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #334155;
+}
+
+.add-doctor-form button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #2563EB;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-doctor-form button:hover {
+  background: #1D4ED8;
+}
+
+.add-doctor-message {
+  margin-top: 15px;
+  font-weight: 600;
+}

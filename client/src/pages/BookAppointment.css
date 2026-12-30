@@ -1,0 +1,104 @@
+
+.booking-page {
+  min-height: 80vh;
+  padding: 50px 20px;
+  background: #F8FAFC;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.booking-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 32px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.booking-card h1 {
+  color: #0F172A;
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+.booking-doctor-info {
+  padding: 20px;
+  margin-bottom: 24px;
+  background: #EFF6FF;
+  border-radius: 12px;
+}
+
+.booking-doctor-info h3 {
+  color: #1D4ED8;
+  margin-bottom: 10px;
+}
+
+.booking-doctor-info p {
+  color: #334155;
+  margin: 8px 0;
+}
+
+.booking-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-card label {
+  color: #334155;
+  font-weight: 600;
+}
+
+.booking-card input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.booking-card input:focus {
+  outline: none;
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.booking-card button {
+  margin-top: 10px;
+  padding: 13px;
+  background: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.booking-card button:hover {
+  background: #1D4ED8;
+}
+
+.booking-success {
+  color: #16A34A;
+  font-weight: 600;
+}
+
+.booking-error {
+  color: #DC2626;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .booking-card {
+    padding: 22px;
+  }
+
+  .booking-card h1 {
+    font-size: 24px;
+  }
+}

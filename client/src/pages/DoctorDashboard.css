@@ -1,0 +1,285 @@
+
+/* Main Dashboard */
+.doctor-dashboard {
+  min-height: 100vh;
+  padding: 55px 7%;
+  background: #F5F8FF;
+  box-sizing: border-box;
+}
+
+.doctor-dashboard-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* Welcome Header */
+.doctor-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.doctor-dashboard-tag {
+  display: inline-block;
+  color: #2563EB;
+  background: #DBEAFE;
+  padding: 8px 15px;
+  border-radius: 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.doctor-dashboard-header h1 {
+  color: #0F172A;
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.doctor-dashboard-header h1 span {
+  color: #2563EB;
+}
+
+.doctor-dashboard-header p {
+  color: #64748B;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.doctor-welcome-icon {
+  width: 85px;
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #DBEAFE;
+  color: #2563EB;
+  font-size: 43px;
+  font-weight: 700;
+  border-radius: 22px;
+  transform: rotate(-5deg);
+}
+
+/* Statistics Grid */
+.doctor-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 45px;
+}
+
+/* Statistics Cards */
+.doctor-stat-card {
+  background: #FFFFFF;
+  padding: 27px;
+  border: 1px solid #E5EAF2;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+  transition: 0.3s ease;
+}
+
+.doctor-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+}
+
+.doctor-stat-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 23px;
+}
+
+.doctor-stat-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.doctor-stat-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #94A3B8;
+}
+
+.doctor-total-icon {
+  background: #DBEAFE;
+  color: #2563EB;
+}
+
+.doctor-pending-icon {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.doctor-confirmed-icon {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+.doctor-stat-card h3 {
+  color: #64748B;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.doctor-stat-card h2 {
+  color: #0F172A;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 10px;
+}
+
+.doctor-stat-card > p {
+  color: #94A3B8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.doctor-total-card {
+  border-top: 3px solid #2563EB;
+}
+
+.doctor-pending-card {
+  border-top: 3px solid #F59E0B;
+}
+
+.doctor-confirmed-card {
+  border-top: 3px solid #10B981;
+}
+
+/* Information Section */
+.doctor-dashboard-info {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: #EFF6FF;
+  border: 1px solid #DBEAFE;
+  border-radius: 15px;
+}
+
+.doctor-info-icon {
+  min-width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #DBEAFE;
+  color: #2563EB;
+  border-radius: 13px;
+  font-size: 27px;
+}
+
+.doctor-dashboard-info h3 {
+  color: #1E3A8A;
+  font-size: 16px;
+  margin: 0 0 7px;
+}
+
+.doctor-dashboard-info p {
+  color: #64748B;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .doctor-dashboard {
+    padding: 40px 5%;
+  }
+
+  .doctor-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doctor-confirmed-card {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .doctor-dashboard {
+    padding: 30px 5%;
+  }
+
+  .doctor-dashboard-header {
+    margin-bottom: 30px;
+  }
+
+  .doctor-dashboard-header h1 {
+    font-size: 25px;
+  }
+
+  .doctor-dashboard-header p {
+    font-size: 14px;
+  }
+
+  .doctor-welcome-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 28px;
+    border-radius: 15px;
+  }
+
+  .doctor-stats {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 35px;
+  }
+
+  .doctor-confirmed-card {
+    grid-column: auto;
+  }
+
+  .doctor-stat-card {
+    padding: 22px;
+  }
+
+  .doctor-stat-card h2 {
+    font-size: 32px;
+  }
+
+  .doctor-dashboard-info {
+    padding: 18px;
+    gap: 13px;
+  }
+
+  .doctor-info-icon {
+    min-width: 43px;
+    height: 43px;
+    font-size: 22px;
+  }
+
+  .doctor-dashboard-info h3 {
+    font-size: 14px;
+  }
+
+  .doctor-dashboard-info p {
+    font-size: 12px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 380px) {
+  .doctor-dashboard-header h1 {
+    font-size: 22px;
+  }
+
+  .doctor-welcome-icon {
+    display: none;
+  }
+}
