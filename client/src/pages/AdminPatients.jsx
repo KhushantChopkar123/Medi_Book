@@ -12,7 +12,7 @@ const AdminPatients = () => {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/patients",
+        "https://medi-book-x63y.onrender.com/api/admin/patients",
         {
           headers: {
             Authorization: `Bearer ${token}`

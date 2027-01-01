@@ -15,7 +15,7 @@ const Doctors = () => {
   useEffect(() => {
     const fetchDoctors = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/doctors");
+        const response = await fetch("https://medi-book-x63y.onrender.com/api/doctors");
         const data = await response.json();
 
         if (!response.ok) {

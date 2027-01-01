@@ -47,7 +47,7 @@ const handleSubmit = async (e) => {
   try {
     const token = localStorage.getItem("token");
 
-    const response = await fetch("http://localhost:5000/api/doctors", {
+    const response = await fetch("https://medi-book-x63y.onrender.com/api/doctors", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

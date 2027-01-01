@@ -14,7 +14,7 @@ const AdminAppointments = () => {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/appointments",
+        "https://medi-book-x63y.onrender.com/api/admin/appointments",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -56,7 +56,7 @@ const AdminAppointments = () => {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/admin/appointments/${appointmentId}/status`,
+        `https://medi-book-x63y.onrender.com/api/admin/appointments/${appointmentId}/status`,
         {
           method: "PATCH",
           headers: {

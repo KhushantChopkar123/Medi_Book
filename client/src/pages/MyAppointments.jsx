@@ -14,7 +14,7 @@ const MyAppointments = () => {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        "http://localhost:5000/api/appointments/my",
+        "https://medi-book-x63y.onrender.com/api/appointments/my",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -54,7 +54,7 @@ const MyAppointments = () => {
       const token = localStorage.getItem("token");
 
       const response = await fetch(
-        `http://localhost:5000/api/appointments/${appointmentId}/cancel`,
+        `https://medi-book-x63y.onrender.com/api/appointments/${appointmentId}/cancel`,
         {
           method: "PATCH",
           headers: {

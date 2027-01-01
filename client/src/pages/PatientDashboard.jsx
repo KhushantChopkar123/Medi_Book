@@ -15,7 +15,7 @@ const PatientDashboard = () => {
         const token = localStorage.getItem("token");
 
         const response = await fetch(
-          "http://localhost:5000/api/appointments/my",
+          "https://medi-book-x63y.onrender.com/api/appointments/my",
           {
             headers: {
               Authorization: `Bearer ${token}`
